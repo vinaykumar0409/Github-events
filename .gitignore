@@ -1,0 +1,30 @@
+# Virtual environment
+gitan/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Data outputs
+data/clean/
+
+# Logs
+logs/
+
+# Python env files
+.env
